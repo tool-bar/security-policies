@@ -1,8 +1,8 @@
 # Toolbar Security Policies
 
-Last updated: 2026-07-01
+Last updated: 2026-07-02
 
-This folder contains Toolbar's company-level security policies. The policies are a work in progress and will continue to change as Toolbar's product, team, vendors, and customer commitments evolve.
+This folder contains Toolbar's company-level security policies. The policies are maintained and updated as Toolbar's product, team, vendors, and customer commitments evolve.
 
 Toolbar takes security seriously and uses these policies to define ownership, recurring reviews, and evidence expectations for operating the service. All Toolbar team members are introduced to the policies through onboarding, training, and regular work together so they know who to ask, how to handle sensitive information, and what to do if something looks wrong.
 
